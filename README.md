@@ -16,7 +16,7 @@ In-depth security case study on credential stuffing attacks and practical MFA de
 
 3. CS50P Final Project: SkyPulse Weather & Air Quality Analyzer
 Link: https://github.com/sadia-codes-27/CS50P-Final-Project
-Real-time CLI Python application integrating live meteorological & air quality APIs with automated pytest unit testing 
+Real-time CLI Python application integrating live meteorological & air quality APIs with automated pytest unit testing.
 
 ------------------------------------------------------------
 
